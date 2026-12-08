@@ -31,7 +31,6 @@ loader = WebBaseLoader(
     ),
 )
 docs = loader.load()
-print(docs)
 
 # split documents
 text_splitter = RecursiveCharacterTextSplitter(
